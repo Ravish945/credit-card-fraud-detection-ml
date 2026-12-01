@@ -1,0 +1,27 @@
+# Python & Virtual Environment
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Raw Dataset (144 MB - download from Kaggle / ULB ML Group)
+data/*.csv
+data/*.zip
+
+# Packaged Archives & Duplicate Unpacked Folder
+Credit_Card_Fraud_Project.zip
+Credit_Card_Fraud_Project/
+
+# Unrelated Seminar Report Document
+Detecting_Financial_Fraud_using_Isolation_Forest_Report.docx
+
+# IDE & OS Metadata
+.idea/
+.vscode/
+.DS_Store
+*.swp
+*.swo
+.env

@@ -1,0 +1,8 @@
+Model Name,Accuracy,Precision,Recall (Catch Rate),F1-Score,PR-AUC,ROC-AUC,Caught Frauds (TP),False Alarms (FP)
+Logistic Regression (Standard),0.9992,0.8289,0.6429,0.7241,0.7388,0.9572,63 / 98,13
+Logistic Regression (SMOTE),0.9746,0.0589,0.9184,0.1106,0.7251,0.9712,90 / 98,1439
+Logistic Regression (RUS),0.9603,0.0384,0.9184,0.0737,0.6933,0.9761,90 / 98,2254
+Logistic Regression (Cost-Weighted),0.9755,0.0609,0.9184,0.1142,0.7175,0.9720,90 / 98,1388
+Random Forest (Balanced Subsample),0.9994,0.8404,0.8061,0.8229,0.8251,0.9751,79 / 98,15
+XGBoost (Cost-Sensitive),0.9987,0.5811,0.8776,0.6992,0.8614,0.9800,86 / 98,62
+Isolation Forest (Anomaly Detection),0.9976,0.3048,0.3265,0.3153,0.1916,0.9536,32 / 98,73
